@@ -25,6 +25,6 @@ O site possui um **modo claro e modo escuro** com um interruptor, além de cards
 ---
 
 ## Modelo visual do site
- ![Preview do site - dark mode](image.png)
- ![Preview do site - ligth mode](image-1.png)
+ ![Preview do site - dark mode](1.jpg)
+ ![Preview do site - ligth mode](4.jpg)
 
